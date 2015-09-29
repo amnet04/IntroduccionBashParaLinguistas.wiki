@@ -1,2 +1,2 @@
-Bienvenidos a  la wiki de Introduccion a Bash para linguistas!
+Bienvenidos a  la wiki de Introducción a Bash para lingüistas!
 
